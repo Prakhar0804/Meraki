@@ -1,0 +1,24 @@
+{
+  "name": "meraki-server",
+  "version": "1.0.0",
+  "description": "Express.js reservation API for Cafe Meraki",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "express",
+    "cafe-meraki",
+    "reservations"
+  ],
+  "author": "Antigravity Studio",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

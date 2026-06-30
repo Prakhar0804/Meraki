@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Meraki Web Application | Project Dashboard</title>
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #FAF6F0;
+            color: #2C221E;
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            border-bottom: 2px solid #D4A373;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.75rem;
+            margin-top: 30px;
+            color: #D4A373;
+        }
+        code {
+            background-color: rgba(44, 34, 30, 0.05);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 0.95rem;
+        }
+        pre {
+            background-color: #2C221E;
+            color: #FAF6F0;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 0.9rem;
+            margin: 15px 0;
+        }
+        a {
+            color: #D4A373;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .grid {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 20px;
+          margin-top: 20px;
+        }
+        .card {
+          background-color: #fff;
+          border: 1px solid rgba(127, 117, 111, 0.2);
+          padding: 20px;
+          border-radius: 12px;
+          box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+        }
+    </style>
+</head>
+<body>
+    <h1>Cafe Meraki | Web Application Dashboard</h1>
+    <p>Following the request to enhance the website structure, we have transitioned the single-page HTML mock into a fully functional, production-ready <strong>React (TypeScript) &amp; Express.js full-stack application</strong>.</p>
+    
+    <h2>Project Architecture</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Frontend (Client)</h3>
+            <p>Built with React, TypeScript, and Vite, featuring custom premium CSS styles and layouts.</p>
+            <ul>
+              <li><a href="client/src/App.tsx">client/src/App.tsx</a> - Entry layout</li>
+              <li><a href="client/src/index.css">client/src/index.css</a> - Style design system</li>
+              <li><a href="client/src/components/Hero.tsx">client/src/components/Hero.tsx</a> - Hero section with the new background</li>
+              <li><a href="client/src/components/ReservationModal.tsx">client/src/components/ReservationModal.tsx</a> - Interactive booking form</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Backend (Server)</h3>
+            <p>Express.js server handling booking persistence and static file serving.</p>
+            <ul>
+              <li><a href="server/index.js">server/index.js</a> - Main Express app</li>
+              <li><a href="server/data/reservations.json">server/data/reservations.json</a> - Active table booking log database</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2>How to Run the Application</h2>
+    
+    <h3>1. Quick Production Run</h3>
+    <p>To run the production-ready server that serves the pre-built React frontend and supports API requests:</p>
+    <pre>cd server
+npm start</pre>
+    <p>Once running, open your browser and navigate to <a href="http://localhost:5000" target="_blank">http://localhost:5000</a>.</p>
+
+    <h3>2. Development Mode</h3>
+    <p>To run with hot-reloading for both client components and server code:</p>
+    <p><strong>Terminal A (Express API on Port 5000):</strong></p>
+    <pre>cd server
+npm run dev</pre>
+    
+    <p><strong>Terminal B (Vite Dev Server on Port 5173):</strong></p>
+    <pre>cd client
+npm run dev</pre>
+    <p>Vite is pre-configured to proxy `/api` calls directly to the Express server. Visit <a href="http://localhost:5173" target="_blank">http://localhost:5173</a> to view the live reload site.</p>
+</body>
+</html>
